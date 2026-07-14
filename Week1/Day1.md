@@ -1,32 +1,45 @@
-🔐 Day 01 — Introduction to Cybersecurity
-Date: 22 June 2026
-Week: 01
-Focus: Cybersecurity Fundamentals
+# 🔐 Day 01 — Introduction to Cybersecurity
 
-📚 Topics Covered
-Introduction to Cybersecurity
-Importance of Information Security
-Common Cyber Threats and Attacks
-Threats, Vulnerabilities & Risks
-CIA Triad
-🧠 Concepts Learned
-Cybersecurity protects systems, networks, applications, and data from unauthorized access and attacks.
-The CIA Triad represents:
-🔒 Confidentiality — Protecting information from unauthorized access
-🛡️ Integrity — Preventing unauthorized modification of data
-⚡ Availability — Ensuring systems and information remain accessible
-A threat can exploit a vulnerability and create security risk.
-Common attacks include malware, phishing, DoS, and unauthorized access.
-💻 Practical Work
-Reviewed basic cybersecurity terminology.
-Studied common types of cyber attacks.
-Examined the CIA Triad.
-Reviewed basic security practices.
-Explored the cybersecurity training environment.
-🎯 Learning Outcome
-Developed a strong foundation in cybersecurity concepts and understood the relationship between threats, vulnerabilities, risks, and the CIA Triad.
+**Date:** 22 June 2026  
+**Week:** 01  
+**Focus:** Cybersecurity Fundamentals
 
-🔜 Next: Cybersecurity Fundamentals & Security Controls Explored the cybersecurity training environment.
+## 📚 Topics Covered
+- Introduction to Cybersecurity
+- Importance of Information Security
+- Common Cyber Threats and Attacks
+- Threats, Vulnerabilities, and Risks
+- CIA Triad
 
-Learning Outcome
-Developed a basic understanding of cybersecurity, security threats, vulnerabilities, risks, and the CIA Triad.
+## 🧠 Concepts Learned
+
+Cybersecurity is the practice of protecting systems, networks, applications, and data from unauthorized access, cyberattacks, and other security threats.
+
+The **CIA Triad** is a fundamental model of information security consisting of:
+
+- **Confidentiality:** Protecting information from unauthorized access.
+- **Integrity:** Ensuring that information remains accurate and is not modified without authorization.
+- **Availability:** Ensuring that systems and information remain accessible to authorized users.
+
+A **threat** can exploit a **vulnerability** and create a **security risk**.
+
+Common cyberattacks include:
+- Malware
+- Phishing
+- Denial-of-Service (DoS)
+- Unauthorized Access
+
+## 💻 Practical Work
+- Reviewed basic cybersecurity terminology.
+- Studied common types of cyberattacks.
+- Examined the CIA Triad and its importance in information security.
+- Reviewed basic cybersecurity practices.
+- Explored the cybersecurity training environment.
+
+## 🎯 Learning Outcome
+
+Developed a foundational understanding of cybersecurity concepts and gained knowledge of security threats, vulnerabilities, risks, common cyberattacks, and the CIA Triad.
+
+## 🔜 Next Learning Focus
+
+Cybersecurity Fundamentals and Security Controls
