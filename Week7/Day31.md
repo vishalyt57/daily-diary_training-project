@@ -1,37 +1,40 @@
-# 🔍 Day 31 — PhishGuard URL Parsing & Detection Logic
+# 🔍 Day 31 — HumanFirewall Text Analysis & Detection Logic
 
 **Date:** 3 August 2026  
 **Week:** 07  
-**Focus:** PhishGuard — URL Parsing & Detection Logic
+**Focus:** HumanFirewall — Text Analysis & Psychological Threat Detection
 
 ## 📚 Topics Covered
-- PhishGuard implementation
-- URL parsing
-- Hostname analysis
-- IP address detection
-- Suspicious keywords
-- URL shortener detection
+- HumanFirewall implementation
+- Text preprocessing
+- NLP-based message analysis
+- Psychological manipulation detection
+- Social engineering indicators
+- Scam keyword identification
 - Rule-based risk assessment
 
 ## 🧠 Concepts Learned
 
-URL parsing allows the scanner to examine different components of a submitted link.
+Text preprocessing helps clean and prepare messages for further analysis.
 
-Hostname analysis helps identify suspicious domains and IP-based URLs.
+NLP-based analysis allows the system to examine message content and identify suspicious communication patterns.
 
-Suspicious keywords such as login, verify, account, and password can contribute to risk assessment.
+Psychological manipulation indicators such as Fear, Urgency, Authority, Isolation, Greed, Trust Exploitation, Emotional Manipulation, and Scarcity can help identify potential scams.
 
-URL-shortening services can hide the destination and therefore require additional analysis.
+Suspicious phrases and keywords can contribute to detecting phishing and social engineering attempts.
 
-Multiple security indicators can be combined using rule-based logic to classify the potential risk of a URL.
+Different scam categories, such as OTP, banking, investment, job, courier, and lottery scams, can be considered during message classification.
+
+Multiple psychological and linguistic indicators can be combined using risk-assessment logic to estimate the potential threat level of a message.
 
 ## 💻 Practical Work
-- Implemented URL parsing functionality.
-- Added hostname and IP-address checks.
-- Added detection for suspicious keywords.
-- Added checks for commonly used URL-shortening services.
-- Connected individual checks to the PhishGuard risk-assessment logic.
+- Implemented text preprocessing functionality.
+- Studied and organized psychological manipulation indicators.
+- Added identification of suspicious keywords and phrases.
+- Worked on detecting common social engineering patterns.
+- Organized scam categories for message analysis.
+- Connected individual detection checks to the HumanFirewall risk-assessment logic.
 
 ## 🎯 Learning Outcome
 
-Implemented the core URL analysis and rule-based detection logic of PhishGuard and connected cybersecurity concepts with a functional security-scanning workflow.
+Developed the core text-analysis and psychological threat-detection logic of HumanFirewall, connecting cybersecurity and NLP concepts with a practical scam detection workflow.
