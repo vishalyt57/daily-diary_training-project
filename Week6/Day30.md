@@ -1,36 +1,40 @@
-# 🛡️ Day 30 — PhishGuard Project Planning & Design
+# 🛡️ Day 30 — HumanFirewall Project Planning & Design
 
 **Date:** 31 July 2026  
 **Week:** 06  
-**Focus:** PhishGuard — Project Planning & Security Design
+**Focus:** HumanFirewall — Project Planning & Security Design
 
 ## 📚 Topics Covered
-- PhishGuard project overview
-- Phishing URL detection
-- Rule-based security analysis
-- System workflow
-- URL analysis requirements
-- Security assessment design
+- HumanFirewall project overview
+- Psychological manipulation detection
+- Social engineering and phishing detection
+- NLP-based message analysis
+- Psychological threat indicators
+- Risk scoring and assessment
+- System workflow and architecture
 
 ## 🧠 Concepts Learned
 
-PhishGuard is designed as a URL security scanner for analyzing potentially suspicious links.
+HumanFirewall is designed as an AI-powered cybersecurity platform that detects psychological manipulation, social engineering, phishing, scam messages, and coercive communication.
 
-The project uses a rule-based approach rather than machine learning.
+The project focuses on identifying psychological manipulation techniques rather than relying only on suspicious keywords.
 
-URL analysis can consider multiple indicators such as hostname structure, IP addresses, suspicious keywords, URL shorteners, and other patterns.
+The system analyzes indicators such as Fear, Urgency, Authority, Isolation, Greed, Trust Exploitation, Emotional Manipulation, and Scarcity.
 
-A structured workflow helps separate URL parsing, rule evaluation, risk assessment, and result presentation.
+Different scam categories, including OTP scams, banking fraud, investment scams, job scams, courier scams, and lottery scams, can be analyzed.
 
-Security results should be presented as a risk assessment, not as a guarantee that a URL is safe or malicious.
+NLP, behavioral analysis, and risk scoring can work together to evaluate suspicious messages and estimate their potential risk.
+
+A structured workflow helps separate text preprocessing, psychological analysis, risk assessment, and result presentation.
 
 ## 💻 Practical Work
-- Defined the main objectives of the PhishGuard project.
-- Designed the URL scanning workflow.
-- Identified important URL security indicators.
-- Planned rule-based detection and risk assessment logic.
-- Prepared the basic structure for implementing the scanner.
+- Defined the main objectives of the HumanFirewall project.
+- Planned the system workflow for detecting psychological manipulation.
+- Identified important psychological and social engineering indicators.
+- Planned NLP-based message analysis and risk-scoring logic.
+- Identified common scam categories for detection.
+- Prepared the basic system architecture for implementation.
 
 ## 🎯 Learning Outcome
 
-Established the architecture and detection strategy for PhishGuard, connecting the cybersecurity concepts learned during training with a practical URL security analysis project.
+Established the architecture and detection strategy for HumanFirewall, connecting cybersecurity, NLP, and psychological manipulation concepts with a practical AI-powered scam detection project.
