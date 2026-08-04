@@ -39,7 +39,3 @@ Common cyberattacks include:
 ## 🎯 Learning Outcome
 
 Developed a foundational understanding of cybersecurity concepts and gained knowledge of security threats, vulnerabilities, risks, common cyberattacks, and the CIA Triad.
-
-## 🔜 Next Learning Focus
-
-Cybersecurity Fundamentals and Security Controls
